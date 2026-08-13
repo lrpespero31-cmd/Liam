@@ -13,8 +13,8 @@
 - Y-coordinate of the second point.
 
 * Sample Output
-#Enter coordinate X: 2
-#Enter coordinate Y: 3
-#Enter coordinate X: 5
-#Enter coordinate Y: 7
-#The distance between the coordinates is 5.00
+- Enter coordinate X: 2
+- Enter coordinate Y: 3
+- Enter coordinate X: 5
+- Enter coordinate Y: 7
+- The distance between the coordinates is 5.00
